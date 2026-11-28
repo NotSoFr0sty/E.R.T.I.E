@@ -2,7 +2,7 @@ https://e-r-t-i-e.onrender.com/
 The linked website is hosted on a free service and doesn't provide enough CPU resources to run the web app in a reasonable time. Running the web app locally is recommended.
 
 _________________________________________________
-********  E.R.T.I.E. Installation Guide  ********
+*********  E.R.T.I.E. Installation Guide  *********
 _________________________________________________
 
     0. Clone this repository onto your computer.
